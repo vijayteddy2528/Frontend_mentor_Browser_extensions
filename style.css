@@ -1,0 +1,230 @@
+ *{
+    margin: 0;
+    padding: 0;
+    
+ }
+ .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+body{font-family: 'Noto Sans', sans-serif;
+    background-color: hsl(217, 61%, 90%);
+    transition: background 0.3s, color 0.3s;
+}
+body.dark-mode{
+   background:linear-gradient(to bottom,hsl(227, 75%, 14%),hsl(226, 25%, 17%),hsl(225, 23%, 24%));
+color:white;
+}
+  .container{
+    background-color: hsl(217, 61%, 90%);
+    display: flex;
+    flex-direction:column;
+   padding:40px 100px;
+   gap: 50px;
+   color: hsl(227, 75%, 14%);
+  
+}
+body.dark-mode .container{
+    background:linear-gradient(to bottom,hsl(227, 75%, 14%),hsl(226, 25%, 17%),hsl(225, 23%, 24%));
+color: white;
+}
+.mode{
+    background-color: white;
+    border-radius: 25px;
+   box-shadow: 0 4px 10px rgba(0, 0,0, 0.3);
+   display: flex;
+   flex-direction: row;
+   justify-content: space-between;
+   align-items: center;
+   
+   padding: 10px;
+}
+body.dark-mode .mode{
+    background-color: hsl(226, 25%, 17%);
+    color: white;
+}
+body.dark-mode .icon1 img{
+    fill: white;
+}
+.icon2{
+    background-color:hsl(0, 0%, 93%) ;
+    border-radius: 10px; 
+    padding: 10px;
+    cursor: pointer;
+    
+    border:none;
+}
+body.dark-mode .icon2{
+    background-color: hsl(225, 23%, 24%);
+}
+.icon2:focus{
+ 
+    outline-color:red;
+}
+body.dark-mode .icon2:hover{
+    background-color:hsl(225, 23%, 34%) ;
+}
+.icon2:hover{
+    background-color: hsl(226, 11%, 37%);
+}
+.exetention-list{   
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+   align-items: center;
+   margin: 0;
+}
+.exetention-list div{
+     display: flex;
+    flex-direction: row;
+    gap:10px;
+   
+}
+.filter-btn{
+    background-color: white;
+border-radius: 20px;
+justify-content: center;
+padding:10px 20px;
+border:1px solid #ccc;
+box-shadow:0 4px 6px rgba(0,0,0,0.2) ;
+cursor: pointer;
+}
+body.dark-mode .filter-btn{
+    background-color:hsl(226, 11%, 37%) ;
+
+}
+.filter-btn:focus{
+    outline-color:red;
+}
+.filter-btn:hover{
+    opacity: 0.3;
+}
+body.dark-mode .filter-btn:hover{
+    opacity:0.5;
+}
+.filter_btn_active{
+    background-color: red;
+    color: white;
+}
+body.dark-mode .filter_btn_active{
+    color:hsl(227, 75%, 14%);
+background-color: red;
+}
+ 
+.extensions{
+   display: grid;
+   grid-template-columns: repeat(3,1fr);
+   gap: 10px;
+}
+.extension{
+   background-color: white;
+   padding:20px;
+   border-radius: 20px;
+  
+}
+body.dark-mode .extension{
+    background-color: hsl(226, 25%, 17%);
+}
+.content{
+    display: flex;
+    gap: 15px;
+padding-bottom: 40px;
+font-size: 15px;}
+.description h2{
+    padding-bottom:10px;
+}
+
+.remove{
+    background-color: white;
+    border:1px solid #ccc;
+    padding:10px;
+    border-radius: 15px;
+    cursor: pointer;
+}
+body.dark-mode .remove{
+    background-color:hsl(226, 25%, 17%);
+    color: white;
+}
+.remove:focus{
+    outline-color: red;
+}
+.remove:hover{
+    background-color:hsl(3, 77%, 44%);
+    color: white;
+}
+body.dark-mode .remove:hover{
+color:hsl(227, 75%, 14%);
+background-color:hsl(3, 77%, 44%) ;
+}
+.toggle{position: relative;
+    background-color:hsl(0, 0%, 78%);
+    height: 25px;
+    width: 40px;
+    border-radius:20px;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    transition:background-color 0.3s ease-in-out;
+}
+.toggle:focus{
+    outline-color: red;
+}
+.toggle-circle{
+    position:absolute;
+    background-color:white;
+    margin-left:2px;
+    width:20px;
+    height:20px;
+    border-radius:50%;
+    transition: transform 0.3s ease-in-out;
+}
+.action{
+    display: flex;
+    flex-direction:row;
+    justify-content: space-between;
+   align-items: center;
+}
+.toggle_isactive{
+    background-color: hsl(3, 77%, 44%);
+}
+.toggle-isacctive:focus{
+    background-color: hsl(3, 86%, 64%);
+}
+.toggle_isactive .toggle-circle{
+    margin-left:17px;
+}
+/* phone design*/
+@media (max-width: 800px) {
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box; 
+    }
+
+    .container, body.dark-mode .container {
+        padding: 20px 10px 40px 10px;
+        width: 100%; 
+        height: 100%;
+        overflow-x: hidden;
+    }
+
+    .mode, body.dark-mode .mode {
+        width: 100%; 
+    }
+
+    .exetention-list, body.dark-mode .exetention-list {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .extensions, body.dark-mode .extensions {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .extension, body.dark-mode .extension {
+        width: 100%;
+    }
+}

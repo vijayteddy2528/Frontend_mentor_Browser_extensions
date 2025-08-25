@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans&display=swap" rel="stylesheet">
+
+  <title>Frontend Mentor | Browser extensions manager UI</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <div class="mode" >
+      <div class="icon1"><img src="./assets/images/logo.svg" alt=""></div>
+      <div class="icon2" tabindex="0"><img src="./assets/images/icon-moon.svg" alt="./assets/images/icon-moon.svg"></div>
+    </div>
+    <!--exetntion list-->
+    <div class="exetention-list">
+      <h1>Extensions List</h1>
+<div> <div class="filter-btn  filter_btn_active" id="all" tabindex="0">All</div>
+  <div class="filter-btn" id="active" tabindex="0">Active</div>
+  <div class="filter-btn" id="inactive" tabindex="0">Inactive</div></div>
+</div>
+
+  <!-- If you plan to use the JSON file to populate the data dynamically, you can delete the content below -->
+<div class="extensions">
+
+<div class="extension">
+  <div class="content">
+    <div class="image"><img src="./assets/images/logo-devlens.svg" alt=""></div>
+    <div class="description">
+       <h2>DevLens</h2>
+  <p>Quickly inspect page layouts and visualize element boundaries.</p>
+  </div>
+   </div>
+ <div class="action">
+     <button class="remove">Remove</button>
+    <div class="toggle" tabindex="0">
+      <div class="toggle-circle"></div>
+    </div>
+    
+   </div>
+</div>
+
+ <div class="extension">
+  <div class="content">
+    <div class="image"><img src="./assets/images/logo-style-spy.svg" alt=""></div>
+  <div class="description">
+       <h2>StyleSpy</h2>
+  <p> Instantly analyze and copy CSS from any webpage element.</p>
+  </div>
+   </div>
+  <div class="action">
+     <button class="remove">Remove</button>
+    <div class="toggle" tabindex="0">
+      <div class="toggle-circle"></div>
+    </div>
+   </div>
+</div>
+
+<div class="extension">
+  <div class="content">
+    <div class="image"><img src="./assets/images/logo-speed-boost.svg" alt=""></div>
+  <div class="description">
+       <h2>SpeedBoost</h2>
+  <p> 
+  Optimizes browser resource usage to accelerate page loading.</p>
+  </div>
+</div>
+  <div class="action">
+      <button class="remove">Remove</button>
+    <div class="toggle" tabindex="0">
+      <div class="toggle-circle"></div>
+    </div>
+    
+  </div>
+</div>
+  
+
+<div class="extension">
+  <div class="content">
+    <div class="image"><img src="./assets/images/logo-json-wizard.svg" alt=""></div>
+  <div class="description">
+       <h2>JSONWizard</h2>
+  <p> 
+  
+  Formats, validates, and prettifies JSON responses in-browser.
+ 
+</p>
+  
+    </div>
+   </div>
+  <div class="action">
+     <button class="remove">Remove</button>
+    <div class="toggle" tabindex="0">
+      <div class="toggle-circle"></div>
+    </div>
+   
+  </div>
+</div>
+  
+<div class="extension">
+  <div class="content">
+    <div class="image"><img src="./assets/images/logo-tab-master-pro.svg" alt=""></div>
+  <div class="description">
+       <h2> TabMaster Pro</h2>
+  <p> 
+  
+  Organizes browser tabs into groups and sessions.</p>
+  
+    </div>
+   </div>
+  <div class="action">
+     <button class="remove">Remove</button>
+    <div class="toggle" tabindex="0">
+      <div class="toggle-circle"></div>
+    </div>
+   
+  </div>
+</div>
+
+<div class="extension">
+  <div class="content">
+    <div class="image"><img src="./assets/images/logo-viewport-buddy.svg" alt=""></div>
+  <div class="description">
+       <h2>ViewportBuddy</h2>
+  <p> 
+  
+  Simulates various screen resolutions directly within the browser.
+  </p>
+  
+    </div>
+   </div>
+  <div class="action">
+     <button class="remove">Remove</button>
+    <div class="toggle" tabindex="0">
+      <div class="toggle-circle"></div>
+    </div>
+   
+  </div>
+</div>
+
+
+<div class="extension">
+  <div class="content">
+    <div class="image"><img src="./assets/images/logo-markup-notes.svg" alt=""></div>
+  <div class="description">
+       <h2>Markup Notes</h2>
+  <p>
+  Enables annotation and notes directly onto webpages for collaborative debugging.
+  </p>
+  
+    </div>
+   </div>
+  <div class="action">
+     <button class="remove">Remove</button>
+    <div class="toggle" tabindex="0">
+      <div class="toggle-circle"></div>
+    </div>
+   
+  </div>
+</div>
+
+<div class="extension">
+  <div class="content">
+    <div class="image"><img src="./assets/images/logo-grid-guides.svg" alt=""></div>
+  <div class="description">
+       <h2>GridGuides</h2>
+  <p>
+  Overlay customizable grids and alignment guides on any webpage.
+  </p>
+  
+    </div>
+   </div>
+  <div class="action">
+     <button class="remove">Remove</button>
+    <div class="toggle" tabindex="0">
+      <div class="toggle-circle"></div>
+    </div>
+   
+  </div>
+</div>
+
+<div class="extension">
+  <div class="content">
+    <div class="image"><img src="./assets/images/logo-palette-picker.svg" alt=""></div>
+  <div class="description">
+       <h2>Palette Picker</h2>
+  <p>
+  Instantly extracts color palettes from any webpage.</p>
+  
+    </div>
+   </div>
+  <div class="action">
+     <button class="remove">Remove</button>
+    <div class="toggle" tabindex="0">
+      <div class="toggle-circle"></div>
+    </div>
+   
+  </div>
+</div>
+
+<div class="extension">
+  <div class="content">
+    <div class="image"><img src="./assets/images/logo-link-checker.svg" alt=""></div>
+  <div class="description">
+       <h2>LinkChecker</h2>
+  <p>
+  Scans and highlights broken links on any page.
+</p>
+  
+    </div>
+   </div>
+  <div class="action">
+     <button class="remove">Remove</button>
+    <div class="toggle" tabindex="0">
+      <div class="toggle-circle"></div>
+    </div>
+   
+  </div>
+</div>
+
+<div class="extension">
+  <div class="content">
+    <div class="image"><img src="./assets/images/logo-dom-snapshot.svg" alt=""></div>
+  <div class="description">
+       <h2>DOM Snapshot</h2>
+  <p>
+  Capture and export DOM structures quickly.</p>
+  
+    </div>
+   </div>
+  <div class="action">
+     <button class="remove">Remove</button>
+    <div class="toggle" tabindex="0">
+      <div class="toggle-circle"></div>
+    </div>
+   
+  </div>
+</div>
+
+<div class="extension">
+  <div class="content">
+    <div class="image"><img src="./assets/images/logo-console-plus.svg" alt=""></div>
+  <div class="description">
+       <h2>ConsolePlus</h2>
+  <p>
+  Enhanced developer console with advanced filtering and logging.</p>
+  
+    </div>
+   </div>
+  <div class="action">
+     <button class="remove">Remove</button>
+    <div class="toggle" tabindex="0">
+      <div class="toggle-circle"></div>
+    </div>
+   
+  </div>
+</div>
+ 
+
+  </div>
+ 
+  
+
+  
+</div>
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="https://github.com/vijayteddy2528">VijayaKumar</a>.
+  </div>
+  <script src="main.js"></script>
+</body>
+</html>
